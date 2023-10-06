@@ -1,4 +1,4 @@
-|Image:| ![](https://instagram.fblr18-1.fna.fbcdn.net/v/t51.2885-19/359794010_960505081907837_5363624307155623353_n.jpg?stp=dst-jpg_s320x320&_nc_ht=instagram.fblr18-1.fna.fbcdn.net&_nc_cat=105&_nc_ohc=JEFZSj5_29kAX_YStcX&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfDV-k7Upb5lDZKEDDEQsg528AzVVe44pEeYF9ApVZ8EuA&oe=65215A9D&_nc_sid=8b3546)|
+|Image:|Your Image|
 |------|-----------|
 |Name:|Nidhi Kugunavar|
 |Address:|Mahantesh Nagar, Belagavi|
@@ -13,7 +13,7 @@
 |Name:|Mallikarjun Gangappa Patil|
 |Address:|Maigur, Jamakhandi thaluk, Bagalkot|
 |Email:|01fe23bcs283@kletech.ac.in|
-|Interests:|none|
+|Interests:|Cricket, handball|
 |Special skills:|none|
 |GitHub:|https://github.com/mallikarjungpatil|
 |LinkedIn:|NA|
@@ -21,9 +21,29 @@
 |Image:|Your Image|
 |------|-----------|
 |Name:|Khushi|
-|Address:||
-|Email:|01fe23bcs283@kletech.ac.in|
-|Interests:|none|
+|Address:|Lingsugur, Raichur district|
+|Email:|01fe23bcs278@kletech.ac.in|
+|Interests:|Music|
 |Special skills:|none|
-|GitHub:|https://github.com/mallikarjungpatil|
+|GitHub:|https://github.com/01fe23bcs278|
+|LinkedIn:|NA|
+
+|Image:|Your Image|
+|------|-----------|
+|Name:|Shashank Bhagoji|
+|Address:|Ktkol, Ramdurga|
+|Email:|01fe23bcs284@kletech.ac.in|
+|Interests:|Playing|
+|Special skills:|none|
+|GitHub:|https://github.com/shashankbhagoji|
+|LinkedIn:|NA|
+
+|Image:|Your Image|
+|------|-----------|
+|Name:|Nikhil Patil|
+|Address:|Vajjeramatti, Mudol Taluk|
+|Email:|01fe23bec283@kletech.ac.in|
+|Interests:|Basketball, Kabbadi|
+|Special skills:|none|
+|GitHub:|https://github.com/Nikhil12308|
 |LinkedIn:|NA|
