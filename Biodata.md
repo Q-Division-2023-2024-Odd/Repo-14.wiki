@@ -17,3 +17,13 @@
 |Special skills:|none|
 |GitHub:|https://github.com/mallikarjungpatil|
 |LinkedIn:|NA|
+
+|Image:|Your Image|
+|------|-----------|
+|Name:|Khushi|
+|Address:||
+|Email:|01fe23bcs283@kletech.ac.in|
+|Interests:|none|
+|Special skills:|none|
+|GitHub:|https://github.com/mallikarjungpatil|
+|LinkedIn:|NA|
