@@ -1,4 +1,4 @@
-|Image:|![](https://drive.google.com/file/d/1pM3tMmEENE9Ty_OiP6JMlhuFFcQ0Y3MU/view)|
+|Image:|![](https://drive.google.com/file/d/1pM3tMmEENE9Ty_OiP6JMlhuFFcQ0Y3MU/view?usp=drive_link)|
 |------|-----------|
 |Name:|Nidhi Kugunavar|
 |Address:|Mahantesh Nagar, Belagavi|
