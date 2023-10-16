@@ -28,7 +28,7 @@
 |GitHub:|https://github.com/01fe23bcs278|
 |LinkedIn:|NA|
 
-|Image:|Your Image|
+|Image:|![WhatsApp Image 2023-10-16 at 7 32 40 PM](https://github.com/Q-Division-2023-2024-Odd/Repo-14/assets/146102651/1de5eb9e-1dc5-463a-bc25-49ad493d2ba9)|
 |------|-----------|
 |Name:|Shashank Bhagoji|
 |Address:|Ktkol, Ramdurga|
