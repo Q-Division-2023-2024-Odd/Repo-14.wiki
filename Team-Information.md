@@ -18,7 +18,7 @@
 |GitHub:|https://github.com/mallikarjungpatil|
 |LinkedIn:|NA|
 
-|Image:|Your Image|
+|Image:|Your Image |
 |------|-----------|
 |Name:|Khushi|
 |Address:|Lingsugur, Raichur district|
