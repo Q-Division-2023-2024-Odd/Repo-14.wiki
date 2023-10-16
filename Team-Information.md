@@ -8,7 +8,7 @@
 |GitHub:|https://github.com/nidhibcs281/nidhibcs281|
 |LinkedIn:|NA|
 
-|Image:|Your Image|
+|Image:|![WhatsApp Image 2023-10-16 at 6 36 51 PM](https://github.com/Q-Division-2023-2024-Odd/Repo-14/assets/146102651/6cdf2bf9-569a-4101-af32-7de8341fd9e9)|
 |------|-----------|
 |Name:|Mallikarjun Gangappa Patil|
 |Address:|Maigur, Jamakhandi thaluk, Bagalkot|
@@ -18,7 +18,7 @@
 |GitHub:|https://github.com/mallikarjungpatil|
 |LinkedIn:|NA|
 
-|Image:|![WhatsApp Image 2023-10-16 at 6 53 47 PM](https://github.com/Q-Division-2023-2024-Odd/Repo-14/assets/146102651/2b6b2d0a-6d04-41a0-8f0f-4247c492f79c) |
+|Image:|![WhatsApp Image 2023-10-16 at 6 53 47 PM](https://github.com/Q-Division-2023-2024-Odd/Repo-14/assets/146102651/2041bf92-d23a-4697-8306-f0386488eaae)|
 |------|-----------|
 |Name:|Khushi|
 |Address:|Lingsugur, Raichur district|
@@ -38,7 +38,7 @@
 |GitHub:|https://github.com/shashankbhagoji|
 |LinkedIn:|NA|
 
-|Image:|Your Image |
+|Image:|![WhatsApp Image 2023-10-16 at 6 34 29 PM](https://github.com/Q-Division-2023-2024-Odd/Repo-14/assets/146102651/9f02c9a9-b544-47f7-bd2d-3113901641b2)|
 |------|-----------|
 |Name:|Nikhil Patil|
 |Address:|Vajjeramatti, Mudol Taluk|
