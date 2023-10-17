@@ -13,6 +13,8 @@
 12. https://5.imimg.com/data5/HO/AM/BX/SELLER-100588596/1.jpg
 13. https://rukminim2.flixcart.com/image/850/1000/xif0q/hose-pipe/c/x/m/12-5-10-meter-1-2-inch-braided-hose-pipe-gardern-car-bike-original-imagztbwpvwtsuan.jpeg?q=90
 14. https://images.app.goo.gl/J6PzJBN5RxntnC3J7
+15. https://images.app.goo.gl/bmmNAxXbJ27dxSo79
+16. https://www.ebay.com/itm/275946596019
 ## Ideas being used for our prototype
 1. https://youtu.be/JKXUmyeZfck?si=i7f-sCX_9by0viIl
 2. https://youtu.be/RSg04ermZu4?si=Hy6Q1uFG17PJ3uag
