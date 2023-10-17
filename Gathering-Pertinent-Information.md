@@ -9,9 +9,10 @@
 8. https://www.google.com/imgres?imgurl=https%3A%2F%2Fprobots.co.in%2Fpub%2Fmedia%2Fcatalog%2Fproduct%2Fcache%2Fd8ddd0f9b0cd008b57085cd218b48832%2Fa%2Fm%2Fam312_pir.jpg&tbnid=O5ofyw-QNjQc9M&vet=1&imgrefurl=https%3A%2F%2Fprobots.co.in%2Fmini-pir-motion-detection-sensor-am-312.html&docid=ZsnCjdJocI8HoM&w=1250&h=1250&source=sh%2Fx%2Fim%2Fm1%2F2&shem=uvafe2
 9.https://m.media-amazon.com/images/I/710efhfmzrL.jpg
 10. https://i.ytimg.com/vi/qdiVmoBQLG0/maxresdefault.jpg
-11. 
-
-
+11. https://pasolite.s3.ap-south-1.amazonaws.com/aslam/pasolite/wp-content/uploads/LE-3951-1-600x600.jpg
+12. https://5.imimg.com/data5/HO/AM/BX/SELLER-100588596/1.jpg
+13. https://rukminim2.flixcart.com/image/850/1000/xif0q/hose-pipe/c/x/m/12-5-10-meter-1-2-inch-braided-hose-pipe-gardern-car-bike-original-imagztbwpvwtsuan.jpeg?q=90
+14. https://images.app.goo.gl/J6PzJBN5RxntnC3J7
 ## Ideas being used for our prototype
 1. https://youtu.be/JKXUmyeZfck?si=i7f-sCX_9by0viIl
 2. https://youtu.be/RSg04ermZu4?si=Hy6Q1uFG17PJ3uag
